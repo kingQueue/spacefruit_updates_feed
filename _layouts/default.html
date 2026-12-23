@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
+  <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | normalize_whitespace | escape }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  {% feed_meta %}
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="masthead">
+    <div class="shell header-inner">
+      <a href="{{ '/' | relative_url }}" class="brand"><span class="brand-dot" aria-hidden="true"></span>spacefruit<span class="brand-sub">updates</span></a>
+      <nav aria-label="Main navigation"><a href="{{ '/' | relative_url }}">Journal</a><a href="https://kingqueue.github.io/spacefruit_website/">Project</a><a href="https://github.com/kingQueue/spacefruit_updates_feed">GitHub</a></nav>
+    </div>
+  </header>
+  <main id="content">{{ content }}</main>
+  <footer class="shell footer"><span>Spacefruit · Development journal</span><a href="{{ '/feed.xml' | relative_url }}">RSS feed ↗</a></footer>
+</body>
+</html>

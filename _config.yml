@@ -1,0 +1,11 @@
+title: Spacefruit Updates
+description: Engineering notes and prototype milestones from the Spacefruit garden robotics project.
+url: https://kingqueue.github.io
+baseurl: /spacefruit_updates_feed
+permalink: /updates/:year/:month/:day/:title/
+markdown: kramdown
+plugins:
+  - jekyll-feed
+exclude:
+  - README.md
+  - AGENTS.md

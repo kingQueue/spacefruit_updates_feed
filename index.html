@@ -1,0 +1,25 @@
+---
+layout: default
+title: Development journal
+---
+<div class="shell">
+  <section class="journal-intro">
+    <p class="eyebrow">Spacefruit journal</p>
+    <h1>Building Spacefruit.</h1>
+    <p>Engineering notes, prototype milestones and experiments from our work on autonomous gardening.</p>
+  </section>
+  <section class="journal" id="updates">
+    <div class="section-head"><h2>Latest updates</h2><a href="{{ '/feed.xml' | relative_url }}">Subscribe via RSS ↗</a></div>
+    {% for post in site.posts %}
+    <article class="card">
+      <div class="card-copy">
+        <p class="author"><span class="avatar" aria-hidden="true">S</span> Spacefruit <span class="meta-dot">·</span> <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %d, %Y" }}</time></p>
+        <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+        <p class="summary">{{ post.summary | escape }}</p>
+        <p class="meta"><span class="tag">{{ post.category | default: 'Engineering' | escape }}</span><a href="{{ post.url | relative_url }}">Read update →</a></p>
+      </div>
+      {% if post.image %}<a class="card-image" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ post.image | relative_url }}" alt=""></a>{% endif %}
+    </article>
+    {% else %}<p class="empty">The first development update will appear here when published.</p>{% endfor %}
+  </section>
+</div>
