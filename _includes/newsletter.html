@@ -1,0 +1,14 @@
+<section class="newsletter" id="newsletter" aria-labelledby="newsletter-title">
+  <h2 id="newsletter-title">Get Spacefruit in your inbox.</h2>
+  <p>Receive a free email digest on days when new development updates are published.</p>
+  <form action="https://simple-newsletter.com/v1/subscriptions/" method="get" class="newsletter-form" accept-charset="UTF-8">
+    <input type="hidden" name="uri" value="{{ '/feed.xml' | absolute_url }}">
+    <input type="hidden" name="return" value="{{ '/' | absolute_url }}#newsletter">
+    <label for="newsletter-email">Email address</label>
+    <div class="newsletter-fields">
+      <input id="newsletter-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+      <button type="submit">Subscribe</button>
+    </div>
+  </form>
+  <p class="newsletter-note">Confirm your subscription by email. Unsubscribe anytime. Delivered by <a href="https://simple-newsletter.com/">Simple Newsletter</a> (<a href="https://simple-newsletter.com/privacy/">privacy policy</a>).</p>
+</section>

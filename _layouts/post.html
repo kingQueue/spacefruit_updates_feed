@@ -11,5 +11,6 @@ layout: default
   </div>
   {% if page.image %}<figure class="article-image"><img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}"><figcaption>{{ page.image_alt | escape }}</figcaption></figure>{% endif %}
   <div class="body">{{ content }}</div>
+  {% include newsletter.html %}
   <div class="article-end"><a href="{{ '/' | relative_url }}">← Back to the development journal</a></div>
 </article>

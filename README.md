@@ -24,3 +24,7 @@ image_alt: Description of the image.
 ```
 
 Only include the image properties when an approved image exists.
+
+## Email newsletter
+
+Subscribers enter their email address in the shared newsletter form and confirm via an email link. [Simple Newsletter](https://simple-newsletter.com/) uses our Atom feed to deliver a daily digest on days when new articles appear. The service manages confirmation and unsubscribe links. There is no local subscriber database or proprietary login. The published feed is the single source of truth for both the journal and the newsletter, so publication approval also authorizes automated delivery to opted-in subscribers.
