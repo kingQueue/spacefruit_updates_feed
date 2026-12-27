@@ -9,7 +9,7 @@ layout: default
     <p class="author"><span class="avatar" aria-hidden="true">S</span> Spacefruit <span class="meta-dot">·</span> <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %d, %Y" }}</time></p>
     <p class="meta"><span class="tag">{{ page.category | default: 'Engineering' | escape }}</span></p>
   </div>
-  {% if page.image %}<figure class="article-image"><img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}"><figcaption>{{ page.image_alt | escape }}</figcaption></figure>{% endif %}
+  {% if page.image and page.image_in_body != true %}<figure class="article-image"><img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}"><figcaption>{{ page.image_alt | escape }}</figcaption></figure>{% endif %}
   <div class="body">{{ content }}</div>
   {% include newsletter.html %}
   <div class="article-end"><a href="{{ '/' | relative_url }}">← Back to the development journal</a></div>
